@@ -1,0 +1,7 @@
+__pycache__/
+.ipynb_checkpoints/
+/outputs/
+/weights/
+/data/*
+!/data/README.md
+!/data/fives_samples.csv
