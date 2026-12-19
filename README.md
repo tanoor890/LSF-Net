@@ -71,11 +71,6 @@ The DR grade follows the international ICDR scale. If your hospital grades by an
 
 All datasets are public and are cited in `data/README.md` with the original article and DOI, the source hospital and the license of each. The DOI of each article leads to the dataset and its terms of use. No dataset, photograph or cache is stored in this repository.
 
-## Not included
-
-- The code that produced each of the 75 gate outcomes in `docs/gates.md`, the baseline methods and the scripts that rebuild the tables and figures of the paper.
-- The two fresh test hospitals of the paper (SUSTech-SYSU and Messidor) and MAPLES-DR, which have to be downloaded by hand.
-- The model weights (see above).
 
 ## License
 
